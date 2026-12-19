@@ -1,8 +1,8 @@
-# iOSVN Scan
+# AVScan
 
 Ứng dụng tiếng Việt dành cho iPhone chạy iOS 16 trở lên. **Chỉ dành cho người từ 18 tuổi.** Tìm mã và mốc thời gian bằng một khung hình qua dịch vụ [AVScan](https://avscan.cc/vi/).
 
-[Tải iOSVN-Scan.ipa](https://github.com/iOSVNNews/Scan-iOSVN-Releases/releases/latest/download/iOSVN-Scan.ipa) · [Kiểm tra SHA-256](https://github.com/iOSVNNews/Scan-iOSVN-Releases/releases/latest/download/SHA256.txt)
+[Tải AVScan.ipa](https://github.com/iOSVNNews/AVScan-iOS/releases/latest/download/AVScan.ipa) · [Kiểm tra SHA-256](https://github.com/iOSVNNews/AVScan-iOS/releases/latest/download/SHA256.txt)
 
 ## Cài đặt
 
@@ -18,8 +18,8 @@ Tải IPA về máy, sau đó ký lại bằng công cụ cài IPA và tài kho�
 
 ## Dữ liệu và dịch vụ
 
-Ứng dụng xử lý ảnh trên iPhone trước khi gửi. Khi bạn xác nhận tìm, tệp JPEG đã cắt được gửi trực tiếp đến avscan.cc. Máy chủ nhận được địa chỉ IP. Hủy tìm kiếm không thể thu hồi ảnh đã gửi. Mục Đã lưu chỉ giữ mã, mốc thời gian và mức tương đồng trên máy. Không cần tài khoản iOSVN.
+Ứng dụng xử lý ảnh trên iPhone trước khi gửi. Khi bạn xác nhận tìm, tệp JPEG đã cắt được gửi trực tiếp đến avscan.cc. Máy chủ nhận được địa chỉ IP. Hủy tìm kiếm không thể thu hồi ảnh đã gửi. Mục Đã lưu chỉ giữ mã, mốc thời gian và mức tương đồng trên máy. Không cần đăng nhập.
 
-iOSVN Scan là ứng dụng độc lập. Dịch vụ tra cứu thuộc AVScan và có thể thay đổi hoặc ngừng hoạt động. Chỉ dùng cho mục đích cá nhân, phi thương mại. Xem [điều khoản sử dụng](https://avscan.cc/vi/terms) và [chính sách quyền riêng tư](https://avscan.cc/vi/privacy-policy).
+Đây là ứng dụng độc lập, không phải ứng dụng chính thức của avscan.cc. Dịch vụ tra cứu thuộc AVScan và có thể thay đổi hoặc ngừng hoạt động. Chỉ dùng cho mục đích cá nhân, phi thương mại. Xem [điều khoản sử dụng](https://avscan.cc/vi/terms) và [chính sách quyền riêng tư](https://avscan.cc/vi/privacy-policy).
 
 Khi báo lỗi, hãy cho biết phiên bản iOS, phiên bản ứng dụng và mô tả thao tác. Không đăng ảnh nhạy cảm trong Issues.
